@@ -1,0 +1,29 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build outputs
+/bin/
+/obj/
+/TestResults/
+
+# Logs
+*.log
+
+# Ignore all solutions except main
+*.sln
+!IntelliSearch/IntelliSearch.sln
+IntelliSearch/EmployeeService/obj/
+IntelliSearch/EmployeeService/bin/
+EmployeeService/obj/Debug/net8.0/
+EmployeeService/obj/
+
+IntelliSearch.Api/bin/
+IntelliSearch.Api/obj/
+IntelliSearchTest/obj/
+ProductService/bin/
+ProductService/obj/
+QuoteService.Api/obj/
+UserService.Api/obj/
+IntelliSearchTest/bin/
